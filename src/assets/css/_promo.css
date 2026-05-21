@@ -1,0 +1,15 @@
+.promo {
+    background-color: #F5F7FA;
+    padding: 96px 0;
+}
+
+.promo__content {
+    display: flex;
+    align-items: center;
+    gap: 115px
+}
+
+.promo__group p{
+    line-height: 24px;
+    margin-bottom: 32px;
+}
